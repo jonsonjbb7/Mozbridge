@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self'; img-src 'self' data:; connect-src 'self'>
+  <title>Gerador de Documentos</title>
+  <link rel="stylesheet" href="../cv-builder/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gerador de Documentos (Apresentação / Trabalho)</h1>
+
+    <form id="docForm">
+      <div class="form-group">
+        <label for="titulo">Título do Documento</label>
+        <input type="text" id="titulo" required>
+      </div>
+      <div class="form-group">
+        <label for="conteudo">Conteúdo</label>
+        <textarea id="conteudo" rows="12" placeholder="Escreva ou cole o texto do documento..." required></textarea>
+      </div>
+      <div class="form-group">
+        <button type="submit">Gerar Pré-visualização</button>
+        <button type="button" id="clearBtn" class="secondary">Limpar</button>
+      </div>
+
+    <div id="preview" style="display:none; margin-top:2rem; padding:1.5rem; border:1px solid #ddd; border-radius:4; background:#fafafa;">
+      <h2 id="previewTitle"></h2>
+      <div id="previewContent"></div>
+    </div>
+
+    <button id="pdfBtn" class="secondary">Exportar PDF</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
