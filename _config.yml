@@ -4,7 +4,7 @@ title: MozBridge
 email: tu@email.com
 description: >-
   Uma ponte digital para produtos e competências em Moçambique.
-baseurl: ""
+baseurl: "/Mozbridge"
 url: "https://jonsonjbb7.github.io"
 # O username acima deve ser alterado para o teu username real do GitHub
 thema: minima
